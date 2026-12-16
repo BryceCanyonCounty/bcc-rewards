@@ -15,7 +15,7 @@ CreateThread(function()
         CREATE TABLE IF NOT EXISTS `bcc_rewardcodes_items` (
             `id` INT(11) NOT NULL AUTO_INCREMENT,
             `code` VARCHAR(50) CHARACTER SET utf8mb3 COLLATE utf8mb3_general_ci NOT NULL,
-            `item` VARCHAR(50) CHARACTER SET utf8mb3 COLLATE utf8mb3_general_ci NOT NULL,
+            `item` VARCHAR(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
             `quantity` INT(11) NOT NULL DEFAULT 1,
             PRIMARY KEY (`id`),
             KEY `bcc_rc_items_code_fk` (`code`),
